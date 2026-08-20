@@ -1,0 +1,1151 @@
+{
+  "patient_id": "ravdess-actor-3",
+  "half_life_s": 6.0,
+  "state": {
+    "valence": 0.29690054555657247,
+    "arousal": 0.08822634024484649,
+    "volatility": 0.8024852713887005,
+    "negative_burden": 0.5276235695747779,
+    "n_readings": 182,
+    "duration_s": 18.3,
+    "dominant": "angry"
+  },
+  "indicators": {
+    "status": "ok",
+    "n_readings": 182,
+    "flags": [
+      {
+        "name": "affective_instability",
+        "rule": "volatility > 0.55",
+        "observed": {
+          "volatility": 0.802
+        }
+      }
+    ],
+    "disclaimer": "Illustrative thresholds. Not clinically validated. Not diagnostic."
+  },
+  "label_mass": {
+    "angry": 51.73143303481994,
+    "disgust": 4.110986223400601,
+    "calm": 48.764920114827774,
+    "sad": 23.90247750447656,
+    "happy": 22.629937601156104
+  },
+  "trajectory": [
+    {
+      "t": 0.0,
+      "valence": -0.6,
+      "arousal": 0.7,
+      "label": "angry"
+    },
+    {
+      "t": 0.1,
+      "valence": -0.6,
+      "arousal": 0.7,
+      "label": "angry"
+    },
+    {
+      "t": 0.2,
+      "valence": -0.6,
+      "arousal": 0.7,
+      "label": "angry"
+    },
+    {
+      "t": 0.3,
+      "valence": -0.6,
+      "arousal": 0.7,
+      "label": "angry"
+    },
+    {
+      "t": 0.4,
+      "valence": -0.6,
+      "arousal": 0.7,
+      "label": "angry"
+    },
+    {
+      "t": 0.5,
+      "valence": -0.6,
+      "arousal": 0.7,
+      "label": "angry"
+    },
+    {
+      "t": 0.6,
+      "valence": -0.6,
+      "arousal": 0.7,
+      "label": "angry"
+    },
+    {
+      "t": 0.7,
+      "valence": -0.6,
+      "arousal": 0.69,
+      "label": "disgust"
+    },
+    {
+      "t": 0.8,
+      "valence": -0.6,
+      "arousal": 0.6902,
+      "label": "angry"
+    },
+    {
+      "t": 0.9,
+      "valence": -0.6,
+      "arousal": 0.6904,
+      "label": "angry"
+    },
+    {
+      "t": 1.0,
+      "valence": -0.6,
+      "arousal": 0.6806,
+      "label": "disgust"
+    },
+    {
+      "t": 1.1,
+      "valence": -0.6,
+      "arousal": 0.671,
+      "label": "disgust"
+    },
+    {
+      "t": 1.2,
+      "valence": -0.6,
+      "arousal": 0.6616,
+      "label": "disgust"
+    },
+    {
+      "t": 1.3,
+      "valence": -0.6,
+      "arousal": 0.6523,
+      "label": "disgust"
+    },
+    {
+      "t": 1.4,
+      "valence": -0.6,
+      "arousal": 0.6433,
+      "label": "disgust"
+    },
+    {
+      "t": 1.5,
+      "valence": -0.6,
+      "arousal": 0.6444,
+      "label": "angry"
+    },
+    {
+      "t": 1.6,
+      "valence": -0.6,
+      "arousal": 0.6455,
+      "label": "angry"
+    },
+    {
+      "t": 1.7,
+      "valence": -0.6,
+      "arousal": 0.6466,
+      "label": "angry"
+    },
+    {
+      "t": 1.8,
+      "valence": -0.6,
+      "arousal": 0.6477,
+      "label": "angry"
+    },
+    {
+      "t": 1.9,
+      "valence": -0.6,
+      "arousal": 0.6487,
+      "label": "angry"
+    },
+    {
+      "t": 2.0,
+      "valence": -0.6,
+      "arousal": 0.6498,
+      "label": "angry"
+    },
+    {
+      "t": 2.1,
+      "valence": -0.6,
+      "arousal": 0.6508,
+      "label": "angry"
+    },
+    {
+      "t": 2.2,
+      "valence": -0.6,
+      "arousal": 0.6517,
+      "label": "angry"
+    },
+    {
+      "t": 2.3,
+      "valence": -0.6,
+      "arousal": 0.6527,
+      "label": "angry"
+    },
+    {
+      "t": 2.4,
+      "valence": -0.6,
+      "arousal": 0.6537,
+      "label": "angry"
+    },
+    {
+      "t": 2.5,
+      "valence": -0.6,
+      "arousal": 0.6546,
+      "label": "angry"
+    },
+    {
+      "t": 2.7,
+      "valence": -0.5772,
+      "arousal": 0.6282,
+      "label": "calm"
+    },
+    {
+      "t": 2.8,
+      "valence": -0.5576,
+      "arousal": 0.6056,
+      "label": "calm"
+    },
+    {
+      "t": 2.9,
+      "valence": -0.5385,
+      "arousal": 0.5835,
+      "label": "calm"
+    },
+    {
+      "t": 3.0,
+      "valence": -0.5197,
+      "arousal": 0.5619,
+      "label": "calm"
+    },
+    {
+      "t": 3.1,
+      "valence": -0.5013,
+      "arousal": 0.5406,
+      "label": "calm"
+    },
+    {
+      "t": 3.2,
+      "valence": -0.5053,
+      "arousal": 0.5218,
+      "label": "sad"
+    },
+    {
+      "t": 3.3,
+      "valence": -0.5092,
+      "arousal": 0.5034,
+      "label": "sad"
+    },
+    {
+      "t": 3.4,
+      "valence": -0.513,
+      "arousal": 0.4853,
+      "label": "sad"
+    },
+    {
+      "t": 3.5,
+      "valence": -0.5167,
+      "arousal": 0.4676,
+      "label": "sad"
+    },
+    {
+      "t": 3.6,
+      "valence": -0.5184,
+      "arousal": 0.4723,
+      "label": "angry"
+    },
+    {
+      "t": 3.7,
+      "valence": -0.5,
+      "arousal": 0.4528,
+      "label": "calm"
+    },
+    {
+      "t": 3.8,
+      "valence": -0.482,
+      "arousal": 0.4338,
+      "label": "calm"
+    },
+    {
+      "t": 3.9,
+      "valence": -0.4864,
+      "arousal": 0.4171,
+      "label": "sad"
+    },
+    {
+      "t": 4.0,
+      "valence": -0.4907,
+      "arousal": 0.4007,
+      "label": "sad"
+    },
+    {
+      "t": 4.1,
+      "valence": -0.4948,
+      "arousal": 0.3847,
+      "label": "sad"
+    },
+    {
+      "t": 4.2,
+      "valence": -0.4989,
+      "arousal": 0.369,
+      "label": "sad"
+    },
+    {
+      "t": 4.3,
+      "valence": -0.503,
+      "arousal": 0.3536,
+      "label": "sad"
+    },
+    {
+      "t": 4.4,
+      "valence": -0.5069,
+      "arousal": 0.3386,
+      "label": "sad"
+    },
+    {
+      "t": 4.5,
+      "valence": -0.5108,
+      "arousal": 0.3238,
+      "label": "sad"
+    },
+    {
+      "t": 4.6,
+      "valence": -0.5146,
+      "arousal": 0.3093,
+      "label": "sad"
+    },
+    {
+      "t": 4.7,
+      "valence": -0.5183,
+      "arousal": 0.2951,
+      "label": "sad"
+    },
+    {
+      "t": 4.8,
+      "valence": -0.5219,
+      "arousal": 0.2812,
+      "label": "sad"
+    },
+    {
+      "t": 4.9,
+      "valence": -0.5255,
+      "arousal": 0.2676,
+      "label": "sad"
+    },
+    {
+      "t": 5.0,
+      "valence": -0.529,
+      "arousal": 0.2543,
+      "label": "sad"
+    },
+    {
+      "t": 5.1,
+      "valence": -0.5304,
+      "arousal": 0.2632,
+      "label": "angry"
+    },
+    {
+      "t": 5.2,
+      "valence": -0.5338,
+      "arousal": 0.2499,
+      "label": "sad"
+    },
+    {
+      "t": 5.3,
+      "valence": -0.5371,
+      "arousal": 0.2369,
+      "label": "sad"
+    },
+    {
+      "t": 5.4,
+      "valence": -0.5383,
+      "arousal": 0.2462,
+      "label": "angry"
+    },
+    {
+      "t": 5.5,
+      "valence": -0.5396,
+      "arousal": 0.2552,
+      "label": "angry"
+    },
+    {
+      "t": 5.6,
+      "valence": -0.5408,
+      "arousal": 0.2641,
+      "label": "angry"
+    },
+    {
+      "t": 5.7,
+      "valence": -0.542,
+      "arousal": 0.2729,
+      "label": "angry"
+    },
+    {
+      "t": 5.8,
+      "valence": -0.5431,
+      "arousal": 0.2814,
+      "label": "angry"
+    },
+    {
+      "t": 5.9,
+      "valence": -0.5443,
+      "arousal": 0.2898,
+      "label": "angry"
+    },
+    {
+      "t": 6.0,
+      "valence": -0.5454,
+      "arousal": 0.298,
+      "label": "angry"
+    },
+    {
+      "t": 6.1,
+      "valence": -0.5465,
+      "arousal": 0.306,
+      "label": "angry"
+    },
+    {
+      "t": 6.2,
+      "valence": -0.5475,
+      "arousal": 0.3139,
+      "label": "angry"
+    },
+    {
+      "t": 6.3,
+      "valence": -0.5486,
+      "arousal": 0.3216,
+      "label": "angry"
+    },
+    {
+      "t": 6.4,
+      "valence": -0.5496,
+      "arousal": 0.3292,
+      "label": "angry"
+    },
+    {
+      "t": 6.5,
+      "valence": -0.5506,
+      "arousal": 0.3366,
+      "label": "angry"
+    },
+    {
+      "t": 6.6,
+      "valence": -0.5516,
+      "arousal": 0.3439,
+      "label": "angry"
+    },
+    {
+      "t": 6.7,
+      "valence": -0.5526,
+      "arousal": 0.351,
+      "label": "angry"
+    },
+    {
+      "t": 6.8,
+      "valence": -0.5535,
+      "arousal": 0.358,
+      "label": "angry"
+    },
+    {
+      "t": 6.9,
+      "valence": -0.5545,
+      "arousal": 0.3648,
+      "label": "angry"
+    },
+    {
+      "t": 7.0,
+      "valence": -0.5554,
+      "arousal": 0.3715,
+      "label": "angry"
+    },
+    {
+      "t": 7.1,
+      "valence": -0.5563,
+      "arousal": 0.3781,
+      "label": "angry"
+    },
+    {
+      "t": 7.2,
+      "valence": -0.5571,
+      "arousal": 0.3845,
+      "label": "angry"
+    },
+    {
+      "t": 7.3,
+      "valence": -0.558,
+      "arousal": 0.3908,
+      "label": "angry"
+    },
+    {
+      "t": 7.4,
+      "valence": -0.5588,
+      "arousal": 0.397,
+      "label": "angry"
+    },
+    {
+      "t": 7.5,
+      "valence": -0.5597,
+      "arousal": 0.4031,
+      "label": "angry"
+    },
+    {
+      "t": 7.6,
+      "valence": -0.5605,
+      "arousal": 0.409,
+      "label": "angry"
+    },
+    {
+      "t": 7.7,
+      "valence": -0.5613,
+      "arousal": 0.4148,
+      "label": "angry"
+    },
+    {
+      "t": 7.8,
+      "valence": -0.562,
+      "arousal": 0.4205,
+      "label": "angry"
+    },
+    {
+      "t": 7.9,
+      "valence": -0.5628,
+      "arousal": 0.4261,
+      "label": "angry"
+    },
+    {
+      "t": 8.1,
+      "valence": -0.5408,
+      "arousal": 0.405,
+      "label": "calm"
+    },
+    {
+      "t": 8.2,
+      "valence": -0.522,
+      "arousal": 0.3869,
+      "label": "calm"
+    },
+    {
+      "t": 8.3,
+      "valence": -0.5035,
+      "arousal": 0.3691,
+      "label": "calm"
+    },
+    {
+      "t": 8.4,
+      "valence": -0.4855,
+      "arousal": 0.3518,
+      "label": "calm"
+    },
+    {
+      "t": 8.5,
+      "valence": -0.4678,
+      "arousal": 0.3347,
+      "label": "calm"
+    },
+    {
+      "t": 8.6,
+      "valence": -0.4724,
+      "arousal": 0.32,
+      "label": "sad"
+    },
+    {
+      "t": 8.7,
+      "valence": -0.477,
+      "arousal": 0.3056,
+      "label": "sad"
+    },
+    {
+      "t": 8.8,
+      "valence": -0.4814,
+      "arousal": 0.2915,
+      "label": "sad"
+    },
+    {
+      "t": 8.9,
+      "valence": -0.4858,
+      "arousal": 0.2777,
+      "label": "sad"
+    },
+    {
+      "t": 9.0,
+      "valence": -0.4881,
+      "arousal": 0.2861,
+      "label": "angry"
+    },
+    {
+      "t": 9.1,
+      "valence": -0.4703,
+      "arousal": 0.2704,
+      "label": "calm"
+    },
+    {
+      "t": 9.2,
+      "valence": -0.4529,
+      "arousal": 0.255,
+      "label": "calm"
+    },
+    {
+      "t": 9.3,
+      "valence": -0.4579,
+      "arousal": 0.2419,
+      "label": "sad"
+    },
+    {
+      "t": 9.4,
+      "valence": -0.4627,
+      "arousal": 0.2291,
+      "label": "sad"
+    },
+    {
+      "t": 9.5,
+      "valence": -0.4674,
+      "arousal": 0.2165,
+      "label": "sad"
+    },
+    {
+      "t": 9.6,
+      "valence": -0.4721,
+      "arousal": 0.2042,
+      "label": "sad"
+    },
+    {
+      "t": 9.7,
+      "valence": -0.4767,
+      "arousal": 0.1921,
+      "label": "sad"
+    },
+    {
+      "t": 9.8,
+      "valence": -0.4811,
+      "arousal": 0.1802,
+      "label": "sad"
+    },
+    {
+      "t": 9.9,
+      "valence": -0.4855,
+      "arousal": 0.1686,
+      "label": "sad"
+    },
+    {
+      "t": 10.0,
+      "valence": -0.4898,
+      "arousal": 0.1573,
+      "label": "sad"
+    },
+    {
+      "t": 10.1,
+      "valence": -0.494,
+      "arousal": 0.1461,
+      "label": "sad"
+    },
+    {
+      "t": 10.2,
+      "valence": -0.4981,
+      "arousal": 0.1352,
+      "label": "sad"
+    },
+    {
+      "t": 10.3,
+      "valence": -0.5021,
+      "arousal": 0.1245,
+      "label": "sad"
+    },
+    {
+      "t": 10.4,
+      "valence": -0.5061,
+      "arousal": 0.114,
+      "label": "sad"
+    },
+    {
+      "t": 10.5,
+      "valence": -0.488,
+      "arousal": 0.1017,
+      "label": "calm"
+    },
+    {
+      "t": 10.6,
+      "valence": -0.4702,
+      "arousal": 0.0897,
+      "label": "calm"
+    },
+    {
+      "t": 10.7,
+      "valence": -0.4528,
+      "arousal": 0.0779,
+      "label": "calm"
+    },
+    {
+      "t": 10.8,
+      "valence": -0.4358,
+      "arousal": 0.0663,
+      "label": "calm"
+    },
+    {
+      "t": 10.9,
+      "valence": -0.419,
+      "arousal": 0.055,
+      "label": "calm"
+    },
+    {
+      "t": 11.0,
+      "valence": -0.4027,
+      "arousal": 0.0439,
+      "label": "calm"
+    },
+    {
+      "t": 11.1,
+      "valence": -0.3866,
+      "arousal": 0.033,
+      "label": "calm"
+    },
+    {
+      "t": 11.2,
+      "valence": -0.3709,
+      "arousal": 0.0224,
+      "label": "calm"
+    },
+    {
+      "t": 11.3,
+      "valence": -0.3555,
+      "arousal": 0.0119,
+      "label": "calm"
+    },
+    {
+      "t": 11.4,
+      "valence": -0.3404,
+      "arousal": 0.0017,
+      "label": "calm"
+    },
+    {
+      "t": 11.5,
+      "valence": -0.3255,
+      "arousal": -0.0084,
+      "label": "calm"
+    },
+    {
+      "t": 11.6,
+      "valence": -0.311,
+      "arousal": -0.0182,
+      "label": "calm"
+    },
+    {
+      "t": 11.7,
+      "valence": -0.2968,
+      "arousal": -0.0278,
+      "label": "calm"
+    },
+    {
+      "t": 11.8,
+      "valence": -0.2829,
+      "arousal": -0.0373,
+      "label": "calm"
+    },
+    {
+      "t": 11.9,
+      "valence": -0.2692,
+      "arousal": -0.0465,
+      "label": "calm"
+    },
+    {
+      "t": 12.0,
+      "valence": -0.2558,
+      "arousal": -0.0556,
+      "label": "calm"
+    },
+    {
+      "t": 12.1,
+      "valence": -0.2427,
+      "arousal": -0.0645,
+      "label": "calm"
+    },
+    {
+      "t": 12.2,
+      "valence": -0.2299,
+      "arousal": -0.0732,
+      "label": "calm"
+    },
+    {
+      "t": 12.3,
+      "valence": -0.2173,
+      "arousal": -0.0817,
+      "label": "calm"
+    },
+    {
+      "t": 12.4,
+      "valence": -0.2049,
+      "arousal": -0.0901,
+      "label": "calm"
+    },
+    {
+      "t": 12.5,
+      "valence": -0.1928,
+      "arousal": -0.0983,
+      "label": "calm"
+    },
+    {
+      "t": 12.6,
+      "valence": -0.181,
+      "arousal": -0.1063,
+      "label": "calm"
+    },
+    {
+      "t": 12.7,
+      "valence": -0.1693,
+      "arousal": -0.1142,
+      "label": "calm"
+    },
+    {
+      "t": 12.8,
+      "valence": -0.158,
+      "arousal": -0.1219,
+      "label": "calm"
+    },
+    {
+      "t": 12.9,
+      "valence": -0.1468,
+      "arousal": -0.1295,
+      "label": "calm"
+    },
+    {
+      "t": 13.0,
+      "valence": -0.1559,
+      "arousal": -0.1129,
+      "label": "angry"
+    },
+    {
+      "t": 13.1,
+      "valence": -0.1647,
+      "arousal": -0.0966,
+      "label": "angry"
+    },
+    {
+      "t": 13.2,
+      "valence": -0.1735,
+      "arousal": -0.0807,
+      "label": "angry"
+    },
+    {
+      "t": 13.3,
+      "valence": -0.182,
+      "arousal": -0.0651,
+      "label": "angry"
+    },
+    {
+      "t": 13.4,
+      "valence": -0.1903,
+      "arousal": -0.0498,
+      "label": "angry"
+    },
+    {
+      "t": 13.5,
+      "valence": -0.1785,
+      "arousal": -0.0588,
+      "label": "calm"
+    },
+    {
+      "t": 13.6,
+      "valence": -0.167,
+      "arousal": -0.0676,
+      "label": "calm"
+    },
+    {
+      "t": 13.7,
+      "valence": -0.1556,
+      "arousal": -0.0763,
+      "label": "calm"
+    },
+    {
+      "t": 13.8,
+      "valence": -0.1645,
+      "arousal": -0.0607,
+      "label": "angry"
+    },
+    {
+      "t": 13.9,
+      "valence": -0.1532,
+      "arousal": -0.0695,
+      "label": "calm"
+    },
+    {
+      "t": 14.0,
+      "valence": -0.1622,
+      "arousal": -0.0541,
+      "label": "angry"
+    },
+    {
+      "t": 14.1,
+      "valence": -0.1509,
+      "arousal": -0.063,
+      "label": "calm"
+    },
+    {
+      "t": 14.2,
+      "valence": -0.1399,
+      "arousal": -0.0718,
+      "label": "calm"
+    },
+    {
+      "t": 14.3,
+      "valence": -0.1291,
+      "arousal": -0.0803,
+      "label": "calm"
+    },
+    {
+      "t": 14.4,
+      "valence": -0.1185,
+      "arousal": -0.0887,
+      "label": "calm"
+    },
+    {
+      "t": 14.5,
+      "valence": -0.1281,
+      "arousal": -0.073,
+      "label": "angry"
+    },
+    {
+      "t": 14.6,
+      "valence": -0.1376,
+      "arousal": -0.0575,
+      "label": "angry"
+    },
+    {
+      "t": 14.7,
+      "valence": -0.1268,
+      "arousal": -0.0664,
+      "label": "calm"
+    },
+    {
+      "t": 14.8,
+      "valence": -0.1163,
+      "arousal": -0.075,
+      "label": "calm"
+    },
+    {
+      "t": 14.9,
+      "valence": -0.106,
+      "arousal": -0.0835,
+      "label": "calm"
+    },
+    {
+      "t": 15.0,
+      "valence": -0.0959,
+      "arousal": -0.0919,
+      "label": "calm"
+    },
+    {
+      "t": 15.1,
+      "valence": -0.0859,
+      "arousal": -0.1,
+      "label": "calm"
+    },
+    {
+      "t": 15.2,
+      "valence": -0.0762,
+      "arousal": -0.108,
+      "label": "calm"
+    },
+    {
+      "t": 15.3,
+      "valence": -0.0667,
+      "arousal": -0.1159,
+      "label": "calm"
+    },
+    {
+      "t": 15.4,
+      "valence": -0.0574,
+      "arousal": -0.1235,
+      "label": "calm"
+    },
+    {
+      "t": 15.5,
+      "valence": -0.0482,
+      "arousal": -0.1311,
+      "label": "calm"
+    },
+    {
+      "t": 15.6,
+      "valence": -0.0392,
+      "arousal": -0.1385,
+      "label": "calm"
+    },
+    {
+      "t": 15.7,
+      "valence": -0.0225,
+      "arousal": -0.1257,
+      "label": "happy"
+    },
+    {
+      "t": 15.8,
+      "valence": -0.014,
+      "arousal": -0.1332,
+      "label": "calm"
+    },
+    {
+      "t": 15.9,
+      "valence": -0.0057,
+      "arousal": -0.1405,
+      "label": "calm"
+    },
+    {
+      "t": 16.0,
+      "valence": 0.0104,
+      "arousal": -0.1277,
+      "label": "happy"
+    },
+    {
+      "t": 16.1,
+      "valence": 0.0262,
+      "arousal": -0.1151,
+      "label": "happy"
+    },
+    {
+      "t": 16.2,
+      "valence": 0.0417,
+      "arousal": -0.1028,
+      "label": "happy"
+    },
+    {
+      "t": 16.3,
+      "valence": 0.0568,
+      "arousal": -0.0908,
+      "label": "happy"
+    },
+    {
+      "t": 16.4,
+      "valence": 0.0717,
+      "arousal": -0.079,
+      "label": "happy"
+    },
+    {
+      "t": 16.5,
+      "valence": 0.0862,
+      "arousal": -0.0674,
+      "label": "happy"
+    },
+    {
+      "t": 16.6,
+      "valence": 0.1005,
+      "arousal": -0.056,
+      "label": "happy"
+    },
+    {
+      "t": 16.7,
+      "valence": 0.1145,
+      "arousal": -0.0449,
+      "label": "happy"
+    },
+    {
+      "t": 16.8,
+      "valence": 0.1282,
+      "arousal": -0.034,
+      "label": "happy"
+    },
+    {
+      "t": 16.9,
+      "valence": 0.1417,
+      "arousal": -0.0233,
+      "label": "happy"
+    },
+    {
+      "t": 17.0,
+      "valence": 0.1548,
+      "arousal": -0.0129,
+      "label": "happy"
+    },
+    {
+      "t": 17.1,
+      "valence": 0.1677,
+      "arousal": -0.0026,
+      "label": "happy"
+    },
+    {
+      "t": 17.2,
+      "valence": 0.1804,
+      "arousal": 0.0074,
+      "label": "happy"
+    },
+    {
+      "t": 17.3,
+      "valence": 0.1928,
+      "arousal": 0.0173,
+      "label": "happy"
+    },
+    {
+      "t": 17.4,
+      "valence": 0.2049,
+      "arousal": 0.0269,
+      "label": "happy"
+    },
+    {
+      "t": 17.5,
+      "valence": 0.2168,
+      "arousal": 0.0364,
+      "label": "happy"
+    },
+    {
+      "t": 17.6,
+      "valence": 0.2205,
+      "arousal": 0.0257,
+      "label": "calm"
+    },
+    {
+      "t": 17.7,
+      "valence": 0.2321,
+      "arousal": 0.0352,
+      "label": "happy"
+    },
+    {
+      "t": 17.8,
+      "valence": 0.2434,
+      "arousal": 0.0445,
+      "label": "happy"
+    },
+    {
+      "t": 17.9,
+      "valence": 0.2546,
+      "arousal": 0.0536,
+      "label": "happy"
+    },
+    {
+      "t": 18.0,
+      "valence": 0.2655,
+      "arousal": 0.0625,
+      "label": "happy"
+    },
+    {
+      "t": 18.1,
+      "valence": 0.2762,
+      "arousal": 0.0712,
+      "label": "happy"
+    },
+    {
+      "t": 18.2,
+      "valence": 0.2866,
+      "arousal": 0.0798,
+      "label": "happy"
+    },
+    {
+      "t": 18.3,
+      "valence": 0.2969,
+      "arousal": 0.0882,
+      "label": "happy"
+    }
+  ],
+  "provenance": {
+    "held_out_actor": "3",
+    "trained_on_actors": [
+      "1",
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "frame_accuracy": 0.5489130434782609,
+    "arc": [
+      "fearful",
+      "sad",
+      "angry",
+      "sad",
+      "neutral",
+      "calm",
+      "happy"
+    ],
+    "note": "Clip order is a constructed clinical arc chosen by us. Predictions are genuine out-of-sample output for an unseen actor. Twin thresholds and intervention effects are illustrative, not clinical."
+  }
+}

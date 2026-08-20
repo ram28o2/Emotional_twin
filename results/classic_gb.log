@@ -1,0 +1,15 @@
+6,367 frames, 1662 features, 8 classes
+train 4,456 / test 1,911
+
+fitting GradientBoostingClassifier(n_estimators=100, max_depth=3) -- expect ~30 min
+
+fit time        : 54.9 min
+accuracy        : 0.9325
+f1 (macro)      : 0.9328
+f1 (weighted)   : 0.9324
+
+HistGradientBoosting, same split : 0.9738
+classic GradientBoosting         : 0.9325  (-0.0413)
+
+Patched results\ravdess_norm.json
+EXIT=0

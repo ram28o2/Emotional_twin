@@ -1,0 +1,25 @@
+6,367 frames, 480 clips
+
+CLIP-independent split, GroupKFold(5)
+    LogisticRegression   acc=0.7595±0.034  f1=0.7463  (108.58s)
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.94767e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=4.75934e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.88786e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.89869e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.85008e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+    RidgeClassifier      acc=0.7639±0.031  f1=0.7381  (2.8s)
+    KNN                  acc=0.6754±0.022  f1=0.6680  (5.59s)
+    GaussianNB           acc=0.3391±0.047  f1=0.3239  (3.25s)
+    DecisionTree         acc=0.5224±0.017  f1=0.5129  (83.4s)
+    RandomForest         acc=0.7364±0.031  f1=0.7319  (76.15s)
+    SVC                  acc=0.7236±0.037  f1=0.7070  (116.05s)
+    GradientBoosting     acc=0.8081±0.031  f1=0.8063  (873.01s)
+
+GB clip accuracy: 0.7308 (old, LOGO +/-0.158)  ->  0.8081 (GroupKFold +/-0.031)
+Patched results\ravdess_norm.json
+CLIP_EXIT=0

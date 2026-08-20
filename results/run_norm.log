@@ -1,0 +1,100 @@
+subsampled every 2th frame: 12,734 -> 6,367
+
+=== ravdess / norm ===
+6,367 frames | 8 classes | 8 groups
+group        1    2    3    4    5    6    7    8
+label                                            
+angry      114  110  118  105  106  117  113  104
+calm       108  114  112  107  123  122  109  101
+disgust    114  112  111  112  116  112  114  109
+fearful    111  102  101   99   92  101   99  109
+happy      104  105  110  103  105  101  106  105
+neutral     47   51   50   47   49   49   55   51
+sad        103  106  103  102   95  110  105  107
+surprised   97  104   95   99  106   93  101  106 
+
+[1/3] RANDOM 70:30 split -- reproduces the paper's protocol
+    LogisticRegression   acc=0.8645  f1=0.8622  (20.87s)
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=3.39182e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+    RidgeClassifier      acc=0.8755  f1=0.8692  (0.47s)
+    KNN                  acc=0.8786  f1=0.8775  (3.45s)
+    GaussianNB           acc=0.3616  f1=0.3415  (0.77s)
+    DecisionTree         acc=0.7520  f1=0.7517  (16.0s)
+    RandomForest         acc=0.9184  f1=0.9180  (11.43s)
+    SVC                  acc=0.8394  f1=0.8308  (20.58s)
+    GradientBoosting     acc=0.9738  f1=0.9747  (149.3s)
+
+[2/3] CLIP-independent split -- removes frame-level leakage
+    LogisticRegression   acc=0.6528±0.269  f1=0.3369  (143.04s)
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.3122e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.32135e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.32501e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.31682e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.32216e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.31974e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+    RidgeClassifier      acc=0.3451±0.278  f1=0.1971  (2.86s)
+    KNN                  acc=0.8248±0.162  f1=0.5063  (1.72s)
+    GaussianNB           acc=0.6880±0.292  f1=0.4495  (1.83s)
+    DecisionTree         acc=0.3590±0.251  f1=0.1485  (99.1s)
+    RandomForest         acc=0.7457±0.180  f1=0.3748  (95.25s)
+    SVC                  acc=0.6656±0.297  f1=0.4107  (109.06s)
+    GradientBoosting     acc=0.7308±0.158  f1=0.3163  (986.42s)
+
+[3/3] SUBJECT-independent split (LOSO) -- the honest number
+    LogisticRegression   acc=0.4302±0.113  f1=0.3458  (168.08s)
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.69275e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.6419e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.63492e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=4.1375e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.68878e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.52101e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.63618e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+C:\Users\hp\AppData\Local\Programs\Python\Python310\lib\site-packages\sklearn\linear_model\_ridge.py:213: LinAlgWarning: Ill-conditioned matrix (rcond=2.60439e-08): result may not be accurate.
+  return linalg.solve(A, Xy, assume_a="pos", overwrite_a=True).T
+    RidgeClassifier      acc=0.4720±0.087  f1=0.3962  (3.82s)
+    KNN                  acc=0.3498±0.061  f1=0.3074  (4.18s)
+    GaussianNB           acc=0.3067±0.091  f1=0.2602  (3.43s)
+    DecisionTree         acc=0.2359±0.067  f1=0.2070  (463.88s)
+    RandomForest         acc=0.3873±0.071  f1=0.3272  (101.18s)
+    SVC                  acc=0.4291±0.084  f1=0.3647  (144.3s)
+    GradientBoosting     acc=0.3769±0.097  f1=0.3190  (1278.34s)
+
+[+] Landmark-group ablation
+  ablation [pose] 132 features
+    GradientBoosting     acc=0.9618  f1=0.9619  (13.3s)
+  ablation [face] 1404 features
+    GradientBoosting     acc=0.8550  f1=0.8514  (136.74s)
+  ablation [hands] 126 features
+    GradientBoosting     acc=0.1413  f1=0.0309  (1.11s)
+  ablation [pose+face+hands] 1662 features
+    GradientBoosting     acc=0.9738  f1=0.9747  (146.03s)
+  ablation [pose] 132 features
+    GradientBoosting     acc=0.1835±0.057  f1=0.1375  (47.82s)
+  ablation [face] 1404 features
+    GradientBoosting     acc=0.3418±0.042  f1=0.2890  (564.82s)
+  ablation [hands] 126 features
+    GradientBoosting     acc=0.1379±0.002  f1=0.0303  (5.12s)
+  ablation [pose+face+hands] 1662 features
+    GradientBoosting     acc=0.3078±0.067  f1=0.2388  (619.78s)
+
+Saved deployable model -> models\gb_ravdess_norm.joblib
+
+Saved results\ravdess_norm.json
+
+  paper protocol (random) : 0.9738
+  honest protocol (subject): 0.3769
+NORM_EXIT=0

@@ -1,0 +1,10 @@
+# mediapipe 1.0 removed the entire mp.solutions API -- Holistic no longer exists.
+# This pipeline requires the 0.10.x line. Do not "upgrade" this pin.
+mediapipe==0.10.21
+opencv-python
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+joblib

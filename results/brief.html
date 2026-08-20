@@ -1,0 +1,402 @@
+<title>Replication brief — Digital Twin ER paper</title>
+<style>
+  :root{
+    --ground:#f6f7f9; --surface:#fff; --sunk:#eef1f5;
+    --ink:#141922; --body:#39424f; --mut:#6d7684;
+    --rule:#dde2e9; --rule-hard:#c3cbd6;
+    --claim:#a8324a; --honest:#245f8f; --gain:#1d7a5f;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){
+      --ground:#0e1218; --surface:#151b23; --sunk:#1b222c;
+      --ink:#e9edf3; --body:#b9c2ce; --mut:#828d9c;
+      --rule:#242c37; --rule-hard:#333d4a;
+      --claim:#e2788c; --honest:#6fb0e0; --gain:#5cc9a3;
+    }
+  }
+  :root[data-theme="dark"]{
+    --ground:#0e1218; --surface:#151b23; --sunk:#1b222c;
+    --ink:#e9edf3; --body:#b9c2ce; --mut:#828d9c;
+    --rule:#242c37; --rule-hard:#333d4a;
+    --claim:#e2788c; --honest:#6fb0e0; --gain:#5cc9a3;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--ground); color:var(--body);
+    font:400 16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:56px 24px 72px}
+  h1,h2{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+        color:var(--ink); font-weight:600; text-wrap:balance; letter-spacing:-.01em}
+  h1{font-size:2rem; line-height:1.15; margin:.4rem 0 .8rem}
+  h2{font-size:1.15rem; margin:2.4rem 0 .7rem; padding-top:1.2rem; border-top:1px solid var(--rule)}
+  p{margin:0 0 .9rem}
+  .eyebrow{font-size:.72rem; letter-spacing:.13em; text-transform:uppercase;
+           color:var(--mut); font-weight:600; margin:0}
+  .lede{font-size:1.08rem; color:var(--ink)}
+  code{font-family:ui-monospace,"Cascadia Code",Consolas,monospace; font-size:.86em;
+       background:var(--sunk); padding:.12em .38em; border-radius:3px}
+  .tablewrap{overflow-x:auto; margin:1.1rem 0}
+  table{border-collapse:collapse; width:100%; font-size:.92rem}
+  th,td{padding:.55rem .7rem; border-bottom:1px solid var(--rule); text-align:left}
+  thead th{font-size:.72rem; letter-spacing:.07em; text-transform:uppercase; color:var(--mut);
+           font-weight:600; border-bottom:1px solid var(--rule-hard); white-space:nowrap}
+  tbody th{font-weight:500; color:var(--ink)}
+  td.n{font-family:ui-monospace,Consolas,monospace; font-variant-numeric:tabular-nums;
+       text-align:right; white-space:nowrap; color:var(--ink)}
+  .claim{color:var(--claim)} .honest{color:var(--honest)} .gain{color:var(--gain)}
+  .sd{color:var(--mut); font-size:.85em}
+  .box{background:var(--surface); border:1px solid var(--rule); border-radius:9px;
+       padding:18px 22px; margin:1.2rem 0}
+  .box.warn{border-color:var(--claim)}
+  .box p:last-child{margin-bottom:0}
+  .box h3{margin:0 0 .5rem; font-size:1rem; color:var(--ink);
+          font-family:system-ui,sans-serif; font-weight:600}
+  .box.warn h3{color:var(--claim)}
+  ul{padding-left:1.15rem} li{margin-bottom:.4rem}
+  .quote{border-left:3px solid var(--honest); padding:.2rem 0 .2rem 16px;
+         margin:1.2rem 0; color:var(--ink); font-size:1.02rem}
+  footer{margin-top:2.6rem; padding-top:1.2rem; border-top:1px solid var(--rule);
+         color:var(--mut); font-size:.84rem}
+
+  figure{margin:1.3rem 0 1.6rem}
+  figcaption{font-size:.84rem; color:var(--mut); margin-top:.7rem; line-height:1.5}
+  .diagram{width:100%; max-width:100%; height:auto; display:block;
+           background:var(--surface); border:1px solid var(--rule); border-radius:9px}
+  .diagram text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .d-box{fill:var(--sunk); stroke:var(--rule-hard); stroke-width:1}
+  .d-col{fill:var(--surface); stroke:var(--rule-hard); stroke-width:1}
+  .d-split{fill:none; stroke:var(--claim); stroke-width:1.5; stroke-dasharray:5 4}
+  .d-lab{fill:var(--ink); font-weight:600; font-size:12.5px}
+  .d-sub{fill:var(--mut); font-size:10.5px}
+  .d-tiny{fill:var(--mut); font-size:9.5px}
+  .d-line{stroke:var(--mut); stroke-width:1.4; fill:none}
+  .d-dash{stroke:var(--mut); stroke-width:1.2; fill:none; stroke-dasharray:4 3}
+  .d-rule{stroke:var(--rule); stroke-width:1}
+  .d-head{fill:var(--mut)}
+  .d-num{font-family:ui-monospace,Consolas,monospace; font-variant-numeric:tabular-nums;
+         font-weight:700; font-size:21px}
+  .d-num-sm{font-family:ui-monospace,Consolas,monospace; font-variant-numeric:tabular-nums;
+            font-weight:600; font-size:13px}
+  .is-claim{fill:var(--claim)} .is-honest{fill:var(--honest)}
+  .verdict-tbl td:first-child{width:38%}
+  .yes{color:var(--gain); font-weight:600}
+  .no{color:var(--claim); font-weight:600}
+</style>
+
+<div class="wrap">
+<p class="eyebrow">Replication brief &middot; one page</p>
+<h1>The 99% comes from the data split, not the model</h1>
+
+<p class="lede">I reproduced the pipeline from Subramanian et&nbsp;al. (<em>IEEE Access</em>
+10, 2022, pp.&nbsp;81155&ndash;81165) on public multi-subject data. It reaches
+<strong>97.4%</strong> under the paper&rsquo;s own protocol. Under an evaluation that
+holds out whole people, the same model scores <strong>37.7%</strong>.</p>
+
+<h2>What was built</h2>
+
+<figure>
+<svg class="diagram" viewBox="0 0 740 434" role="img"
+     aria-label="The feature pipeline is identical for all three evaluations; only the way the data is divided changes, and that alone moves gradient boosting from 0.9738 to 0.3769. On synthetic data with no signal, the same random split still returns 1.0000 while both honest splits return chance.">
+  <defs>
+    <marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" class="d-head"/>
+    </marker>
+  </defs>
+
+  <!-- shared pipeline -->
+  <rect class="d-box" x="18"  y="20" width="222" height="54" rx="6"/>
+  <rect class="d-box" x="259" y="20" width="222" height="54" rx="6"/>
+  <rect class="d-box" x="500" y="20" width="222" height="54" rx="6"/>
+
+  <text class="d-lab" x="129" y="42" text-anchor="middle">RAVDESS &#8594; MediaPipe</text>
+  <text class="d-sub" x="129" y="59" text-anchor="middle">8 actors &#183; 6,367 frames &#183; 543 landmarks</text>
+  <text class="d-lab" x="370" y="42" text-anchor="middle">1,662 features</text>
+  <text class="d-sub" x="370" y="59" text-anchor="middle">raw image coords | body-centred</text>
+  <text class="d-lab" x="611" y="42" text-anchor="middle">8 classifiers</text>
+  <text class="d-sub" x="611" y="59" text-anchor="middle">LogReg &#8230; GradientBoosting</text>
+
+  <line class="d-line" x1="240" y1="47" x2="255" y2="47" marker-end="url(#ar)"/>
+  <line class="d-line" x1="481" y1="47" x2="496" y2="47" marker-end="url(#ar)"/>
+  <line class="d-line" x1="370" y1="74" x2="370" y2="92" marker-end="url(#ar)"/>
+
+  <!-- the variable -->
+  <rect class="d-split" x="18" y="96" width="704" height="38" rx="6"/>
+  <text class="d-lab is-claim" x="370" y="120" text-anchor="middle">THE SPLIT &#8212; the only thing that differs below this line</text>
+
+  <line class="d-line" x1="129" y1="134" x2="129" y2="154" marker-end="url(#ar)"/>
+  <line class="d-line" x1="370" y1="134" x2="370" y2="154" marker-end="url(#ar)"/>
+  <line class="d-line" x1="611" y1="134" x2="611" y2="154" marker-end="url(#ar)"/>
+
+  <!-- three outcomes -->
+  <rect class="d-col" x="18"  y="158" width="222" height="154" rx="6"/>
+  <rect class="d-col" x="259" y="158" width="222" height="154" rx="6"/>
+  <rect class="d-col" x="500" y="158" width="222" height="154" rx="6"/>
+
+  <text class="d-lab" x="129" y="181" text-anchor="middle">random 70:30</text>
+  <text class="d-sub" x="129" y="198" text-anchor="middle">holds out: nothing</text>
+  <text class="d-lab" x="370" y="181" text-anchor="middle">clip held out</text>
+  <text class="d-sub" x="370" y="198" text-anchor="middle">holds out: whole takes</text>
+  <text class="d-lab" x="611" y="181" text-anchor="middle">subject held out</text>
+  <text class="d-sub" x="611" y="198" text-anchor="middle">holds out: whole people</text>
+
+  <line class="d-rule" x1="34"  y1="208" x2="224" y2="208"/>
+  <line class="d-rule" x1="275" y1="208" x2="465" y2="208"/>
+  <line class="d-rule" x1="516" y1="208" x2="706" y2="208"/>
+
+  <text class="d-num is-claim"  x="129" y="240" text-anchor="middle">0.9738</text>
+  <text class="d-num is-honest" x="370" y="240" text-anchor="middle">0.8081</text>
+  <text class="d-num is-honest" x="611" y="240" text-anchor="middle">0.3769</text>
+  <text class="d-tiny" x="129" y="256" text-anchor="middle">real data &#183; gradient boosting</text>
+  <text class="d-tiny" x="370" y="256" text-anchor="middle">real data &#183; gradient boosting</text>
+  <text class="d-tiny" x="611" y="256" text-anchor="middle">real data &#183; gradient boosting</text>
+
+  <line class="d-rule" x1="34"  y1="268" x2="224" y2="268"/>
+  <line class="d-rule" x1="275" y1="268" x2="465" y2="268"/>
+  <line class="d-rule" x1="516" y1="268" x2="706" y2="268"/>
+
+  <text class="d-num-sm is-claim"  x="129" y="290" text-anchor="middle">1.0000</text>
+  <text class="d-num-sm is-honest" x="370" y="290" text-anchor="middle">&#8776; 0.12</text>
+  <text class="d-num-sm is-honest" x="611" y="290" text-anchor="middle">&#8776; 0.11</text>
+  <text class="d-tiny" x="129" y="305" text-anchor="middle">noise control &#183; no signal</text>
+  <text class="d-tiny" x="370" y="305" text-anchor="middle">noise control &#183; chance</text>
+  <text class="d-tiny" x="611" y="305" text-anchor="middle">noise control &#183; chance</text>
+
+  <!-- twin branch -->
+  <path class="d-dash" d="M611,312 L611,336 L129,336 L129,356" marker-end="url(#ar)"/>
+  <text class="d-sub" x="370" y="331" text-anchor="middle">per-frame predictions on a held-out actor</text>
+
+  <rect class="d-box" x="18"  y="360" width="222" height="48" rx="6"/>
+  <rect class="d-box" x="259" y="360" width="222" height="48" rx="6"/>
+  <rect class="d-box" x="500" y="360" width="222" height="48" rx="6"/>
+  <text class="d-lab" x="129" y="381" text-anchor="middle">PatientTwin</text>
+  <text class="d-sub" x="129" y="397" text-anchor="middle">circumplex state over time</text>
+  <text class="d-lab" x="370" y="381" text-anchor="middle">derived measures</text>
+  <text class="d-sub" x="370" y="397" text-anchor="middle">valence &#183; arousal &#183; volatility</text>
+  <text class="d-lab" x="611" y="381" text-anchor="middle">indicators + what-if</text>
+  <text class="d-sub" x="611" y="397" text-anchor="middle">flags, ranked interventions</text>
+
+  <line class="d-line" x1="240" y1="384" x2="255" y2="384" marker-end="url(#ar)"/>
+  <line class="d-line" x1="481" y1="384" x2="496" y2="384" marker-end="url(#ar)"/>
+</svg>
+<figcaption>Everything above the dashed line is held constant &mdash; same frames,
+same 1,662 features, same eight classifiers. Only the division of the data
+changes, and that alone moves gradient boosting from 0.9738 to 0.3769. The lower
+number in each column is the same protocol run on synthetic data containing no
+emotion signal at all: the random split still returns a perfect score, both
+honest splits correctly return chance. The dashed branch is the digital twin
+layer, built on genuine out-of-sample predictions.</figcaption>
+</figure>
+
+<h2>The result</h2>
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Evaluation protocol</th><th>Gradient Boosting</th><th>Note</th></tr></thead>
+  <tbody>
+    <tr><th>Paper&rsquo;s reported figure</th><td class="n">0.99&ndash;1.00</td>
+        <td>as published (F1 = 1.00)</td></tr>
+    <tr><th>Random 70:30 &mdash; their protocol</th><td class="n claim">0.9738</td>
+        <td>my reproduction of it</td></tr>
+    <tr><th>&hellip; their literal estimator</th><td class="n claim">0.9325</td>
+        <td>sklearn <code>GradientBoostingClassifier</code></td></tr>
+    <tr><th>Whole clips held out</th><td class="n">0.8081 <span class="sd">&plusmn;0.031</span></td>
+        <td>&minus;16.6 pt: duplicate frames</td></tr>
+    <tr><th>Whole people held out</th><td class="n honest">0.3769 <span class="sd">&plusmn;0.097</span></td>
+        <td>&minus;43.1 pt more; chance = 0.125</td></tr>
+  </tbody>
+</table>
+</div>
+
+<p>8 subjects, 6,367 frames, 8 classes &mdash; deliberately close to the paper&rsquo;s
+5,991 frames so data volume isn&rsquo;t a confound. All eight of the paper&rsquo;s
+classifiers show the same collapse.</p>
+
+<h2>Why it happens</h2>
+<p>The paper randomly splits 5,991 <em>consecutive video frames</em> 70:30. Adjacent
+frames of someone holding an expression are near-identical images, so almost every
+test frame has its own neighbour sitting in training. The classifier retrieves
+duplicates rather than recognising emotion.</p>
+
+<p>Two signatures confirm it. <strong>KNN falls hardest (&minus;52.9 pt)</strong> &mdash;
+nearest-neighbour is precisely the algorithm that gains from a near-copy in memory.
+<strong>Gaussian Naive Bayes barely moves (&minus;5.5 pt)</strong> &mdash; it was too weak
+to exploit the leakage. The models that won under the original protocol are exactly
+the ones that lose most under an honest one.</p>
+
+<h2>The control experiment</h2>
+<p>A sceptic can still answer the table above with &ldquo;perhaps the task is simply
+hard across different people.&rdquo; This closes that door.</p>
+
+<p>I synthesised a corpus in which <strong>the label is statistically independent of
+every feature by construction</strong> &mdash; mutual information exactly zero, nothing
+to learn. The only structure is what real video has: each subject carries a fixed
+identity signature, each clip adds a small offset, and successive frames within a
+clip differ only by sensor noise. Labels were drawn at random per clip.</p>
+
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Model</th><th>Random 70:30</th><th>Clip held out</th><th>Subject held out</th></tr></thead>
+  <tbody>
+    <tr><th>KNN</th><td class="n claim">1.0000</td><td class="n honest">0.0972</td><td class="n honest">0.1064</td></tr>
+    <tr><th>RandomForest</th><td class="n claim">1.0000</td><td class="n honest">0.1174</td><td class="n honest">0.1056</td></tr>
+    <tr><th>SVC</th><td class="n claim">1.0000</td><td class="n honest">0.1154</td><td class="n honest">0.1207</td></tr>
+    <tr><th>LogisticRegression</th><td class="n claim">1.0000</td><td class="n honest">0.1015</td><td class="n honest">0.1425</td></tr>
+    <tr><th><em>correct answer</em></th><td class="n">0.125</td><td class="n">0.125</td><td class="n">0.125</td></tr>
+  </tbody>
+</table>
+</div>
+
+<div class="box warn">
+  <h3>The paper&rsquo;s protocol scores 100% on noise</h3>
+  <p>Both honest protocols return chance, exactly as they must. The paper&rsquo;s
+  protocol returns <strong>100.0% accuracy with F1&nbsp;=&nbsp;1.00</strong> &mdash;
+  its own published figure &mdash; on data where being right is impossible.</p>
+  <p>This is not evidence that the paper&rsquo;s system does nothing. It is evidence
+  that <em>the paper&rsquo;s evaluation cannot tell the difference</em>. A protocol that
+  awards a perfect score to pure noise cannot be used to support a claim of 99%.</p>
+</div>
+
+<p>Reproduce with <code>python src/leakage_demo.py</code> (seeded, runs in under a
+minute).</p>
+
+<h2>The mechanism, in one row</h2>
+<div class="box">
+  <h3>Pose landmarks encode identity, not emotion</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Landmark group</th><th>Features</th><th>Random split</th><th>People held out</th></tr></thead>
+    <tbody>
+      <tr><th>pose only</th><td class="n">132</td><td class="n claim">0.9618</td><td class="n honest">0.1835</td></tr>
+      <tr><th>face only</th><td class="n">1404</td><td class="n">0.8550</td><td class="n honest">0.3418</td></tr>
+      <tr><th>all</th><td class="n">1662</td><td class="n claim">0.9738</td><td class="n honest">0.3078</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>132 pose coordinates alone nearly reproduce the headline number on 8% of the
+  features &mdash; then fall to near chance (0.125) on unseen people. They encode body
+  proportions and seating position: enough to identify <em>who</em> a frame belongs to,
+  almost nothing about what the person feels. Face-only therefore <em>beats</em> the
+  full feature vector when generalising to a new person.</p>
+</div>
+
+<h2>Base paper vs this implementation</h2>
+<div class="tablewrap">
+<table>
+  <thead><tr><th>Component</th><th>Base paper</th><th>This implementation</th></tr></thead>
+  <tbody>
+    <tr><th>Dataset</th><td>5,991 frames, 3 volunteers, custom &mdash; <em>never released</em></td>
+        <td>6,367 frames, 8 actors, RAVDESS &mdash; public, re-downloadable</td></tr>
+    <tr><th>Subjects</th><td class="n">3</td><td class="n">8</td></tr>
+    <tr><th>Feature extraction</th><td>MediaPipe Holistic, 543 landmarks &rarr; 1,662 features</td>
+        <td>identical &mdash; verified feature-for-feature</td></tr>
+    <tr><th>Coordinate frame</th><td>raw image coordinates</td>
+        <td>raw <em>and</em> body-centred, compared head-to-head</td></tr>
+    <tr><th>Classifiers</th><td>8, gradient boosting best</td>
+        <td>same 8, incl. the literal <code>GradientBoostingClassifier</code></td></tr>
+    <tr><th>Evaluation</th><td>random 70:30 over frames only</td>
+        <td>random + clip-held-out + leave-one-subject-out</td></tr>
+    <tr><th>Leakage control</th><td>none</td>
+        <td>two held-out protocols + synthetic no-signal control</td></tr>
+    <tr><th>Feature ablation</th><td>none</td><td>pose / face / hands, both protocols</td></tr>
+    <tr><th>Headline accuracy</th><td class="n claim">0.99&ndash;1.00</td>
+        <td class="n"><span class="claim">0.9738</span> their protocol &middot;
+            <span class="honest">0.3769</span> honest</td></tr>
+    <tr><th>Digital twin</th><td>drawn in Figs.&nbsp;1&ndash;2, <em>not implemented</em></td>
+        <td>implemented &mdash; circumplex state, indicators, what-if projection</td></tr>
+    <tr><th>Real-time demo</th><td>Fig.&nbsp;9, webcam</td>
+        <td><code>realtime.py</code> (webcam) + <code>twin_session.py</code> (no camera)</td></tr>
+    <tr><th>Clinical framing</th><td>&ldquo;early diagnosis of life-threatening diseases&rdquo;</td>
+        <td>explicitly non-diagnostic; every threshold labelled illustrative</td></tr>
+    <tr><th>Reproducibility</th><td>data unavailable; no code</td>
+        <td>seeded code, public data, resumable download</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Verdict</h2>
+<div class="tablewrap">
+<table class="verdict-tbl">
+  <tbody>
+    <tr><td>Does the pipeline reproduce?</td>
+        <td><span class="yes">Yes</span> &mdash; 0.9738 under the paper&rsquo;s own protocol,
+        0.9325 with its literal estimator.</td></tr>
+    <tr><td>Does the 99% claim hold?</td>
+        <td><span class="no">No</span> &mdash; it is a property of the split, not the model.</td></tr>
+    <tr><td>Is the system worthless?</td>
+        <td><span class="no">No</span> &mdash; 0.3769 against 0.125 chance is real signal,
+        roughly 3&times; chance. It is simply not 99%.</td></tr>
+    <tr><td>Is the evaluation sound?</td>
+        <td><span class="no">No</span> &mdash; it awards 100% and F1&nbsp;=&nbsp;1.00 to
+        pure noise.</td></tr>
+    <tr><td>Where does the inflation come from?</td>
+        <td>Near-duplicate frames (&minus;16.6&nbsp;pt) and person-specific features
+        (&minus;43.1&nbsp;pt). Pose landmarks encode identity, not emotion.</td></tr>
+    <tr><td>Can it be improved?</td>
+        <td><span class="yes">Yes</span> &mdash; body-centred normalisation lifts all
+        eight models; dropping pose beats using all 1,662 features.</td></tr>
+    <tr><td>Is the digital twin real?</td>
+        <td><span class="yes">Now yes</span> &mdash; the paper describes it, this
+        implements it, on genuine out-of-sample predictions.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<div class="box">
+  <h3>In one sentence</h3>
+  <p>The system works and the pipeline reproduces exactly &mdash; but the reported
+  99% measures the evaluation procedure rather than the model, and the honest
+  subject-independent figure is 0.3769 against 0.125 chance.</p>
+</div>
+
+<h2>How to state the claim</h2>
+<div class="quote">The evaluation design cannot distinguish a genuine result from
+frame leakage &mdash; it awards 100% to pure noise. On comparable public data it
+yields 97.4%, while the subject-independent figure is 37.7%.</div>
+<p>That is defensible. &ldquo;Their result is wrong&rdquo; is not &mdash; their dataset was
+never released, so I tested the <em>protocol</em>, which is dataset-independent. The
+noise control is what makes the claim airtight: it is a statement about the
+measuring instrument, and it holds regardless of whose data goes through it.</p>
+
+<h2>Why this helps the thesis</h2>
+<p>An extension of the paper is derivative. A replication that reproduces the
+result, identifies the flaw, quantifies it, explains the mechanism, and supplies
+the missing component is an original contribution. The alternative is worse:
+building on a 99% baseline a reviewer later dismantles.</p>
+<p>Also delivered: a landmark <strong>normalisation fix</strong> (body-centred coordinate
+frame &mdash; improves all 8 models on the honest split, KNN +8.7 pt, SVC +7.6, RF +6.7),
+and the <strong>digital twin</strong> that Figs.&nbsp;1&ndash;2 promise but the paper never
+implements, driven by real out-of-sample predictions on a held-out actor.</p>
+
+<h2>Stated limitations</h2>
+<ul>
+  <li><strong>8 actors, not 24</strong> &mdash; download bandwidth was the constraint. Valid
+  for leave-one-subject-out and ~3&times; the original&rsquo;s three volunteers, but more
+  actors would tighten the error bars.</li>
+  <li><strong>RAVDESS, not their data</strong> &mdash; theirs was never released. Both are
+  acted emotion, so neither speaks to spontaneous patient affect.</li>
+  <li><strong>Estimator &mdash; checked.</strong> Most runs use
+  <code>HistGradientBoostingClassifier</code> because the paper&rsquo;s literal
+  <code>GradientBoostingClassifier</code> takes 54.9&nbsp;min per fit at 1,662 features here
+  (~10.7&nbsp;h for a 12-fold LOSO). I ran the literal estimator once on the random
+  split to verify: <strong>0.9325</strong>, F1&nbsp;0.9328 &mdash; slightly <em>below</em>
+  the substitute&rsquo;s 0.9738, so the substitution was generous to the paper rather
+  than self-serving. The subject-independent figure rests on
+  <code>HistGradientBoosting</code> plus the seven other algorithms, all of which
+  collapse identically.</li>
+</ul>
+
+<div class="box warn">
+  <h3>One decision that is yours</h3>
+  <p>The paper claims its pipeline supports &ldquo;early diagnosis of life-threatening
+  diseases.&rdquo; I implemented the digital twin but scoped every threshold as
+  illustrative and explicitly non-diagnostic &mdash; nothing is calibrated against
+  PHQ-9, GAD-7 or any clinical instrument. If the thesis framing relies on the
+  diagnostic angle, that claim needs to be reinstated, defended or narrowed
+  deliberately &mdash; not discovered in a viva.</p>
+</div>
+
+<footer>Every figure is generated from the results JSON; no number here is
+transcribed by hand. Full report, figures and reproduction steps available
+separately.</footer>
+</div>

@@ -1,0 +1,37 @@
+{
+  "config": {
+    "subjects": 8,
+    "classes": 8,
+    "clips_per_subject": 40,
+    "frames_per_clip": 25,
+    "dim": 300,
+    "identity_sd": 1.0,
+    "clip_sd": 0.5,
+    "frame_sd": 0.05,
+    "seed": 0
+  },
+  "chance": 0.125,
+  "results": {
+    "KNN": {
+      "random": 1.0,
+      "clip": 0.09724999999999999,
+      "subject": 0.106375
+    },
+    "RandomForest": {
+      "random": 1.0,
+      "clip": 0.11737499999999998,
+      "subject": 0.105625
+    },
+    "SVC": {
+      "random": 1.0,
+      "clip": 0.115375,
+      "subject": 0.12075
+    },
+    "LogisticRegression": {
+      "random": 1.0,
+      "clip": 0.1015,
+      "subject": 0.14250000000000002
+    }
+  },
+  "note": "Labels are statistically independent of features by construction. True accuracy for any leak-free evaluation is chance."
+}

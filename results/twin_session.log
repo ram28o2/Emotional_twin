@@ -1,0 +1,22 @@
+train on 7 actors (11,134 frames), hold out actor 3 (1,600 frames)
+fitting GradientBoosting...
+streaming 184 frames (18s of simulated session)
+
+frame-level accuracy on this unseen actor: 0.5489
+
+Digital twin -- patient ravdess-actor-3
+  readings        : 182 over 18.3s
+  dominant        : angry
+  valence/arousal : +0.297 / +0.088
+  volatility      : 0.802
+  negative burden : 52.8%
+  flags           :
+      - affective_instability  [volatility > 0.55]
+  what-if ranking :
+      family_presence      valence +0.397
+      analgesia            valence +0.321
+      reassurance          valence +0.300
+  NOTE: demonstrator only -- thresholds and effects are not clinically validated.
+
+Saved results\twin_actor3.json
+TWIN_EXIT=0

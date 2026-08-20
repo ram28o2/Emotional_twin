@@ -1,0 +1,755 @@
+{
+  "patient_id": "demo-01",
+  "half_life_s": 8.0,
+  "state": {
+    "valence": -0.662003651062264,
+    "arousal": 0.12404005344520862,
+    "volatility": 0.011367664784148737,
+    "negative_burden": 1.0,
+    "n_readings": 120,
+    "duration_s": 7.933333333333334,
+    "dominant": "anxious"
+  },
+  "indicators": {
+    "status": "ok",
+    "n_readings": 120,
+    "flags": [
+      {
+        "name": "sustained_negative_affect",
+        "rule": "negative_burden > 0.60 and valence < -0.30",
+        "observed": {
+          "negative_burden": 1.0,
+          "valence": -0.662
+        }
+      }
+    ],
+    "disclaimer": "Illustrative thresholds. Not clinically validated. Not diagnostic."
+  },
+  "label_mass": {
+    "anxious": 48.76239052750704,
+    "fear": 23.451230591352104,
+    "sad": 23.67537061145925
+  },
+  "trajectory": [
+    {
+      "t": 0.0,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.067,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.133,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.2,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.267,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.333,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.4,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.467,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.533,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.6,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.667,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.733,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.8,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.867,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 0.933,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.0,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.067,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.133,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.2,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.267,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.333,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.4,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.467,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.533,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.6,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.667,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.733,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.8,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.867,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 1.933,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 2.0,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 2.067,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 2.133,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 2.2,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 2.267,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 2.333,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 2.4,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 2.467,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 2.533,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 2.6,
+      "valence": -0.6,
+      "arousal": 0.5,
+      "label": "anxious"
+    },
+    {
+      "t": 2.667,
+      "valence": -0.602,
+      "arousal": 0.504,
+      "label": "fear"
+    },
+    {
+      "t": 2.733,
+      "valence": -0.604,
+      "arousal": 0.5079,
+      "label": "fear"
+    },
+    {
+      "t": 2.8,
+      "valence": -0.6059,
+      "arousal": 0.5118,
+      "label": "fear"
+    },
+    {
+      "t": 2.867,
+      "valence": -0.6078,
+      "arousal": 0.5155,
+      "label": "fear"
+    },
+    {
+      "t": 2.933,
+      "valence": -0.6096,
+      "arousal": 0.5192,
+      "label": "fear"
+    },
+    {
+      "t": 3.0,
+      "valence": -0.6114,
+      "arousal": 0.5228,
+      "label": "fear"
+    },
+    {
+      "t": 3.067,
+      "valence": -0.6132,
+      "arousal": 0.5264,
+      "label": "fear"
+    },
+    {
+      "t": 3.133,
+      "valence": -0.6149,
+      "arousal": 0.5298,
+      "label": "fear"
+    },
+    {
+      "t": 3.2,
+      "valence": -0.6166,
+      "arousal": 0.5333,
+      "label": "fear"
+    },
+    {
+      "t": 3.267,
+      "valence": -0.6183,
+      "arousal": 0.5366,
+      "label": "fear"
+    },
+    {
+      "t": 3.333,
+      "valence": -0.6199,
+      "arousal": 0.5399,
+      "label": "fear"
+    },
+    {
+      "t": 3.4,
+      "valence": -0.6215,
+      "arousal": 0.5431,
+      "label": "fear"
+    },
+    {
+      "t": 3.467,
+      "valence": -0.6231,
+      "arousal": 0.5462,
+      "label": "fear"
+    },
+    {
+      "t": 3.533,
+      "valence": -0.6246,
+      "arousal": 0.5493,
+      "label": "fear"
+    },
+    {
+      "t": 3.6,
+      "valence": -0.6261,
+      "arousal": 0.5523,
+      "label": "fear"
+    },
+    {
+      "t": 3.667,
+      "valence": -0.6276,
+      "arousal": 0.5552,
+      "label": "fear"
+    },
+    {
+      "t": 3.733,
+      "valence": -0.6291,
+      "arousal": 0.5581,
+      "label": "fear"
+    },
+    {
+      "t": 3.8,
+      "valence": -0.6305,
+      "arousal": 0.561,
+      "label": "fear"
+    },
+    {
+      "t": 3.867,
+      "valence": -0.6319,
+      "arousal": 0.5638,
+      "label": "fear"
+    },
+    {
+      "t": 3.933,
+      "valence": -0.6332,
+      "arousal": 0.5665,
+      "label": "fear"
+    },
+    {
+      "t": 4.0,
+      "valence": -0.6346,
+      "arousal": 0.5691,
+      "label": "fear"
+    },
+    {
+      "t": 4.067,
+      "valence": -0.6359,
+      "arousal": 0.5718,
+      "label": "fear"
+    },
+    {
+      "t": 4.133,
+      "valence": -0.6372,
+      "arousal": 0.5743,
+      "label": "fear"
+    },
+    {
+      "t": 4.2,
+      "valence": -0.6384,
+      "arousal": 0.5768,
+      "label": "fear"
+    },
+    {
+      "t": 4.267,
+      "valence": -0.6397,
+      "arousal": 0.5793,
+      "label": "fear"
+    },
+    {
+      "t": 4.333,
+      "valence": -0.6409,
+      "arousal": 0.5817,
+      "label": "fear"
+    },
+    {
+      "t": 4.4,
+      "valence": -0.642,
+      "arousal": 0.5841,
+      "label": "fear"
+    },
+    {
+      "t": 4.467,
+      "valence": -0.6432,
+      "arousal": 0.5864,
+      "label": "fear"
+    },
+    {
+      "t": 4.533,
+      "valence": -0.6443,
+      "arousal": 0.5887,
+      "label": "fear"
+    },
+    {
+      "t": 4.6,
+      "valence": -0.6455,
+      "arousal": 0.5909,
+      "label": "fear"
+    },
+    {
+      "t": 4.667,
+      "valence": -0.6445,
+      "arousal": 0.5891,
+      "label": "anxious"
+    },
+    {
+      "t": 4.733,
+      "valence": -0.6437,
+      "arousal": 0.5873,
+      "label": "anxious"
+    },
+    {
+      "t": 4.8,
+      "valence": -0.6428,
+      "arousal": 0.5856,
+      "label": "anxious"
+    },
+    {
+      "t": 4.867,
+      "valence": -0.6419,
+      "arousal": 0.5838,
+      "label": "anxious"
+    },
+    {
+      "t": 4.933,
+      "valence": -0.6411,
+      "arousal": 0.5822,
+      "label": "anxious"
+    },
+    {
+      "t": 5.0,
+      "valence": -0.6403,
+      "arousal": 0.5805,
+      "label": "anxious"
+    },
+    {
+      "t": 5.067,
+      "valence": -0.6395,
+      "arousal": 0.5789,
+      "label": "anxious"
+    },
+    {
+      "t": 5.133,
+      "valence": -0.6387,
+      "arousal": 0.5773,
+      "label": "anxious"
+    },
+    {
+      "t": 5.2,
+      "valence": -0.6379,
+      "arousal": 0.5758,
+      "label": "anxious"
+    },
+    {
+      "t": 5.267,
+      "valence": -0.6371,
+      "arousal": 0.5743,
+      "label": "anxious"
+    },
+    {
+      "t": 5.333,
+      "valence": -0.6364,
+      "arousal": 0.5728,
+      "label": "anxious"
+    },
+    {
+      "t": 5.4,
+      "valence": -0.6357,
+      "arousal": 0.5713,
+      "label": "anxious"
+    },
+    {
+      "t": 5.467,
+      "valence": -0.635,
+      "arousal": 0.5699,
+      "label": "anxious"
+    },
+    {
+      "t": 5.533,
+      "valence": -0.6343,
+      "arousal": 0.5685,
+      "label": "anxious"
+    },
+    {
+      "t": 5.6,
+      "valence": -0.6336,
+      "arousal": 0.5671,
+      "label": "anxious"
+    },
+    {
+      "t": 5.667,
+      "valence": -0.6329,
+      "arousal": 0.5658,
+      "label": "anxious"
+    },
+    {
+      "t": 5.733,
+      "valence": -0.6322,
+      "arousal": 0.5645,
+      "label": "anxious"
+    },
+    {
+      "t": 5.8,
+      "valence": -0.6316,
+      "arousal": 0.5632,
+      "label": "anxious"
+    },
+    {
+      "t": 5.867,
+      "valence": -0.631,
+      "arousal": 0.5619,
+      "label": "anxious"
+    },
+    {
+      "t": 5.933,
+      "valence": -0.6303,
+      "arousal": 0.5607,
+      "label": "anxious"
+    },
+    {
+      "t": 6.0,
+      "valence": -0.6317,
+      "arousal": 0.5415,
+      "label": "sad"
+    },
+    {
+      "t": 6.067,
+      "valence": -0.6331,
+      "arousal": 0.5226,
+      "label": "sad"
+    },
+    {
+      "t": 6.133,
+      "valence": -0.6344,
+      "arousal": 0.5042,
+      "label": "sad"
+    },
+    {
+      "t": 6.2,
+      "valence": -0.6358,
+      "arousal": 0.4861,
+      "label": "sad"
+    },
+    {
+      "t": 6.267,
+      "valence": -0.637,
+      "arousal": 0.4684,
+      "label": "sad"
+    },
+    {
+      "t": 6.333,
+      "valence": -0.6383,
+      "arousal": 0.451,
+      "label": "sad"
+    },
+    {
+      "t": 6.4,
+      "valence": -0.6395,
+      "arousal": 0.434,
+      "label": "sad"
+    },
+    {
+      "t": 6.467,
+      "valence": -0.6407,
+      "arousal": 0.4173,
+      "label": "sad"
+    },
+    {
+      "t": 6.533,
+      "valence": -0.6419,
+      "arousal": 0.401,
+      "label": "sad"
+    },
+    {
+      "t": 6.6,
+      "valence": -0.6431,
+      "arousal": 0.385,
+      "label": "sad"
+    },
+    {
+      "t": 6.667,
+      "valence": -0.6442,
+      "arousal": 0.3693,
+      "label": "sad"
+    },
+    {
+      "t": 6.733,
+      "valence": -0.6453,
+      "arousal": 0.3539,
+      "label": "sad"
+    },
+    {
+      "t": 6.8,
+      "valence": -0.6464,
+      "arousal": 0.3388,
+      "label": "sad"
+    },
+    {
+      "t": 6.867,
+      "valence": -0.6475,
+      "arousal": 0.324,
+      "label": "sad"
+    },
+    {
+      "t": 6.933,
+      "valence": -0.6486,
+      "arousal": 0.3095,
+      "label": "sad"
+    },
+    {
+      "t": 7.0,
+      "valence": -0.6496,
+      "arousal": 0.2953,
+      "label": "sad"
+    },
+    {
+      "t": 7.067,
+      "valence": -0.6506,
+      "arousal": 0.2814,
+      "label": "sad"
+    },
+    {
+      "t": 7.133,
+      "valence": -0.6516,
+      "arousal": 0.2678,
+      "label": "sad"
+    },
+    {
+      "t": 7.2,
+      "valence": -0.6525,
+      "arousal": 0.2545,
+      "label": "sad"
+    },
+    {
+      "t": 7.267,
+      "valence": -0.6535,
+      "arousal": 0.2414,
+      "label": "sad"
+    },
+    {
+      "t": 7.333,
+      "valence": -0.6544,
+      "arousal": 0.2285,
+      "label": "sad"
+    },
+    {
+      "t": 7.4,
+      "valence": -0.6553,
+      "arousal": 0.216,
+      "label": "sad"
+    },
+    {
+      "t": 7.467,
+      "valence": -0.6562,
+      "arousal": 0.2036,
+      "label": "sad"
+    },
+    {
+      "t": 7.533,
+      "valence": -0.6571,
+      "arousal": 0.1916,
+      "label": "sad"
+    },
+    {
+      "t": 7.6,
+      "valence": -0.658,
+      "arousal": 0.1797,
+      "label": "sad"
+    },
+    {
+      "t": 7.667,
+      "valence": -0.6588,
+      "arousal": 0.1681,
+      "label": "sad"
+    },
+    {
+      "t": 7.733,
+      "valence": -0.6596,
+      "arousal": 0.1568,
+      "label": "sad"
+    },
+    {
+      "t": 7.8,
+      "valence": -0.6604,
+      "arousal": 0.1456,
+      "label": "sad"
+    },
+    {
+      "t": 7.867,
+      "valence": -0.6612,
+      "arousal": 0.1347,
+      "label": "sad"
+    },
+    {
+      "t": 7.933,
+      "valence": -0.662,
+      "arousal": 0.124,
+      "label": "sad"
+    }
+  ]
+}
